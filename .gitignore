@@ -1,0 +1,41 @@
+# Compiled binaries and package files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Output directories (commonly used for builds)
+bin/
+obj/
+dist/
+
+# Architecture-specific build artifacts
+*.5
+*.6
+*.7
+*.8
+*.9
+*.a
+
+# Go toolchain workspace and test artifacts
+_obj/
+_test/
+_testmain.go
+
+# Coverage and profiling data
+*.out
+*.coverprofile
+
+# Dependency directories
+# Un-comment the line below if you prefer caching vendor libraries locally instead of downloading via modules
+# vendor/
+
+# Go developer workspace overrides
+go.work
+go.work.sum
+
+# Local environment configuration file
+.env
